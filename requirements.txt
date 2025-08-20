@@ -1,0 +1,2 @@
+# This app uses only Python's built-in tkinter library
+# No additional packages required
